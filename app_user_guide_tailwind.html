@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Budget and Expense Tracker - App User Guide</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: "#172b4d",
+            accent: "#315c91",
+            mist: "#edf3f9"
+          },
+          fontFamily: {
+            sans: ["Inter", "ui-sans-serif", "system-ui", "sans-serif"]
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+    @page { size: A4; margin: 0; }
+    @media print {
+      html, body { background: white !important; }
+      .guide-page {
+        width: 210mm !important;
+        height: 297mm !important;
+        min-height: 297mm !important;
+        margin: 0 !important;
+        border: 0 !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+        break-after: page;
+        page-break-after: always;
+        overflow: hidden !important;
+      }
+      .guide-page:last-child { break-after: auto; page-break-after: auto; }
+      * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+      .no-print { display: none !important; }
+    }
+  </style>
+</head>
+<body class="bg-slate-100 font-sans text-slate-700 antialiased">
+  <div class="no-print mx-auto flex max-w-5xl items-center justify-between gap-4 px-4 py-4">
+    <p class="text-sm text-slate-600">Four-page app user guide · Tailwind CSS</p>
+    <button onclick="window.print()" class="rounded-lg bg-ink px-4 py-2 text-sm font-semibold text-white shadow hover:bg-accent focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-2">Print / Save as PDF</button>
+  </div>
+
+  <main class="mx-auto max-w-[210mm] space-y-6 px-3 pb-8">
+    <!-- PAGE 1: COVER -->
+    <section class="guide-page relative flex min-h-[297mm] flex-col justify-center overflow-hidden rounded-xl bg-gradient-to-br from-slate-50 via-blue-50 to-slate-200 px-10 py-14 shadow-xl sm:px-16">
+      <div class="absolute -right-24 -top-24 h-80 w-80 rounded-full border border-blue-200/70 shadow-[0_0_0_28px_rgba(49,92,145,0.04),0_0_0_58px_rgba(49,92,145,0.025)]"></div>
+      <p class="relative text-xs font-bold uppercase tracking-[0.22em] text-accent">App User Guide</p>
+      <div class="relative mt-12 grid h-20 w-20 place-items-center rounded-3xl bg-ink text-5xl font-extrabold text-white shadow-xl">£</div>
+      <h1 class="relative mt-9 max-w-2xl text-4xl font-extrabold leading-tight tracking-tight text-ink sm:text-5xl">Personal Budget<br>and Expense Tracker</h1>
+      <p class="relative mt-6 max-w-xl text-lg leading-8 text-slate-600">A practical guide to recording transactions, managing budgets and understanding your spending.</p>
+      <div class="relative mt-10 h-1 w-20 rounded-full bg-accent"></div>
+      <div class="relative mt-6 flex flex-wrap gap-x-7 gap-y-2 text-[10px] font-bold uppercase tracking-[0.16em] text-slate-500">
+        <span>Quick start</span><span>User instructions</span><span>Version 1.0</span>
+      </div>
+      <div class="relative mt-20 max-w-xl border-l-4 border-blue-300 bg-white/70 px-5 py-4 text-xs leading-6 text-slate-500">
+        This guide describes the core functions of the Personal Budget and Expense Tracker project. Actual screen names and controls may vary according to the implemented application.
+      </div>
+      <footer class="absolute bottom-8 left-10 right-10 flex justify-between border-t border-slate-300 pt-3 text-[10px] text-slate-400 sm:left-16 sm:right-16">
+        <span>Personal Budget and Expense Tracker</span><span>01 / 04</span>
+      </footer>
+    </section>
+
+    <!-- PAGE 2: GETTING STARTED -->
+    <section class="guide-page relative min-h-[297mm] rounded-xl bg-white px-8 py-10 shadow-xl sm:px-14 sm:py-12">
+      <header class="flex items-center justify-between border-b border-slate-200 pb-5">
+        <div><p class="text-[10px] font-bold uppercase tracking-[0.2em] text-accent">01 · Getting started</p><h2 class="mt-2 text-3xl font-extrabold tracking-tight text-ink">Know your way around</h2></div>
+        <div class="grid h-12 w-12 place-items-center rounded-2xl bg-mist text-2xl text-accent">⌂</div>
+      </header>
+      <p class="mt-6 text-sm leading-7 text-slate-600">The Personal Budget and Expense Tracker helps you keep income and spending records in one place. Use it to review financial activity, organise transactions and compare spending with a budget.</p>
+
+      <h3 class="mb-3 mt-7 text-base font-bold text-ink">What you can do</h3>
+      <div class="grid grid-cols-1 gap-3 sm:grid-cols-2">
+        <article class="rounded-xl border border-slate-200 bg-slate-50/70 p-4">
+          <div class="grid h-8 w-8 place-items-center rounded-lg bg-mist text-lg font-bold text-accent">＋</div>
+          <h4 class="mt-3 text-sm font-bold text-ink">Record transactions</h4>
+          <p class="mt-1 text-xs leading-5 text-slate-500">Add income and expenses with an amount, date, type and category.</p>
+        </article>
+        <article class="rounded-xl border border-slate-200 bg-slate-50/70 p-4">
+          <div class="grid h-8 w-8 place-items-center rounded-lg bg-mist text-lg font-bold text-accent">▤</div>
+          <h4 class="mt-3 text-sm font-bold text-ink">Review history</h4>
+          <p class="mt-1 text-xs leading-5 text-slate-500">View saved transactions and filter by date, category or type when supported.</p>
+        </article>
+        <article class="rounded-xl border border-slate-200 bg-slate-50/70 p-4">
+          <div class="grid h-8 w-8 place-items-center rounded-lg bg-mist text-lg font-bold text-accent">◎</div>
+          <h4 class="mt-3 text-sm font-bold text-ink">Set budgets</h4>
+          <p class="mt-1 text-xs leading-5 text-slate-500">Define a spending limit and monitor the amount used.</p>
+        </article>
+        <article class="rounded-xl border border-slate-200 bg-slate-50/70 p-4">
+          <div class="grid h-8 w-8 place-items-center rounded-lg bg-mist text-lg font-bold text-accent">▥</div>
+          <h4 class="mt-3 text-sm font-bold text-ink">Understand patterns</h4>
+          <p class="mt-1 text-xs leading-5 text-slate-500">Use totals and charts to understand spending by category and over time.</p>
+        </article>
+      </div>
+
+      <h3 class="mb-3 mt-7 text-base font-bold text-ink">Getting started</h3>
+      <ol class="space-y-3">
+        <li class="flex gap-3"><span class="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-ink text-xs font-bold text-white">1</span><div><b class="text-sm text-ink">Open the application</b><p class="mt-0.5 text-xs leading-5 text-slate-500">Launch the tracker using the web address or application shortcut supplied with your installation.</p></div></li>
+        <li class="flex gap-3"><span class="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-ink text-xs font-bold text-white">2</span><div><b class="text-sm text-ink">Go to the dashboard</b><p class="mt-0.5 text-xs leading-5 text-slate-500">Review the summary of income, expenditure, net balance and budget progress, if available.</p></div></li>
+        <li class="flex gap-3"><span class="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-ink text-xs font-bold text-white">3</span><div><b class="text-sm text-ink">Choose a reporting period</b><p class="mt-0.5 text-xs leading-5 text-slate-500">Select the month or date range you want to review and check the selected period.</p></div></li>
+        <li class="flex gap-3"><span class="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-ink text-xs font-bold text-white">4</span><div><b class="text-sm text-ink">Add your first transaction</b><p class="mt-0.5 text-xs leading-5 text-slate-500">Open the transaction area and enter the details of an income or expense record.</p></div></li>
+      </ol>
+
+      <aside class="mt-6 rounded-xl border border-emerald-100 bg-emerald-50 p-4">
+        <p class="text-xs font-bold text-emerald-800">Good practice</p>
+        <p class="mt-1 text-xs leading-5 text-emerald-900/80">Enter transactions regularly and use consistent categories. Missing or incorrectly entered records can make totals and charts misleading.</p>
+      </aside>
+      <footer class="absolute bottom-8 left-8 right-8 flex justify-between border-t border-slate-200 pt-3 text-[10px] text-slate-400 sm:left-14 sm:right-14"><span>Personal Budget and Expense Tracker</span><span>02 / 04</span></footer>
+    </section>
+
+    <!-- PAGE 3: TRANSACTIONS -->
+    <section class="guide-page relative min-h-[297mm] rounded-xl bg-white px-8 py-10 shadow-xl sm:px-14 sm:py-12">
+      <header class="flex items-center justify-between border-b border-slate-200 pb-5">
+        <div><p class="text-[10px] font-bold uppercase tracking-[0.2em] text-accent">02 · Transactions</p><h2 class="mt-2 text-3xl font-extrabold tracking-tight text-ink">Record money in and out</h2></div>
+        <div class="grid h-12 w-12 place-items-center rounded-2xl bg-mist text-2xl text-accent">＋</div>
+      </header>
+      <p class="mt-6 text-sm leading-7 text-slate-600">Transactions are the foundation of the tracker. Each record should identify the amount, transaction type, date and category. A description can help you recognise the payment later.</p>
+
+      <h3 class="mb-3 mt-7 text-base font-bold text-ink">Adding a transaction</h3>
+      <div class="grid grid-cols-1 gap-3 sm:grid-cols-2">
+        <div class="flex gap-3 rounded-xl border border-slate-200 p-4"><span class="text-lg font-extrabold text-blue-300">01</span><div><b class="text-sm text-ink">Open Add Transaction</b><p class="mt-1 text-xs leading-5 text-slate-500">Choose the option for creating a new transaction.</p></div></div>
+        <div class="flex gap-3 rounded-xl border border-slate-200 p-4"><span class="text-lg font-extrabold text-blue-300">02</span><div><b class="text-sm text-ink">Choose the type</b><p class="mt-1 text-xs leading-5 text-slate-500">Select Income for money received or Expense for money spent.</p></div></div>
+        <div class="flex gap-3 rounded-xl border border-slate-200 p-4"><span class="text-lg font-extrabold text-blue-300">03</span><div><b class="text-sm text-ink">Enter the details</b><p class="mt-1 text-xs leading-5 text-slate-500">Provide the amount, date and category. Add a short description if supported.</p></div></div>
+        <div class="flex gap-3 rounded-xl border border-slate-200 p-4"><span class="text-lg font-extrabold text-blue-300">04</span><div><b class="text-sm text-ink">Save and check</b><p class="mt-1 text-xs leading-5 text-slate-500">Submit the record and confirm it appears in transaction history.</p></div></div>
+      </div>
+
+      <h3 class="mb-3 mt-7 text-base font-bold text-ink">Example transaction details</h3>
+      <div class="rounded-2xl border border-slate-200 bg-slate-50 p-5">
+        <div class="flex items-center justify-between text-[10px] font-bold uppercase tracking-widest text-slate-400"><span>Example only</span><span class="rounded-full bg-orange-100 px-3 py-1 normal-case tracking-normal text-orange-800">Expense</span></div>
+        <p class="mt-2 text-3xl font-extrabold text-ink">£32.50</p>
+        <div class="mt-4 grid grid-cols-2 gap-4 sm:grid-cols-3">
+          <div><p class="text-[9px] font-bold tracking-widest text-slate-400">DATE</p><p class="mt-1 text-xs font-semibold text-slate-700">09 Dec 2026</p></div>
+          <div><p class="text-[9px] font-bold tracking-widest text-slate-400">CATEGORY</p><p class="mt-1 text-xs font-semibold text-slate-700">Food</p></div>
+          <div><p class="text-[9px] font-bold tracking-widest text-slate-400">DESCRIPTION</p><p class="mt-1 text-xs font-semibold text-slate-700">Weekly groceries</p></div>
+        </div>
+      </div>
+
+      <h3 class="mb-3 mt-7 text-base font-bold text-ink">Editing or deleting a record</h3>
+      <ul class="space-y-3 pl-5 text-xs leading-6 text-slate-600 marker:text-accent">
+        <li><b class="text-ink">Edit:</b> Open the transaction, change the incorrect details and save the update. Check that history and totals reflect the change.</li>
+        <li><b class="text-ink">Delete:</b> Select the delete option only when you are sure the record should be removed. Read any confirmation prompt before proceeding.</li>
+      </ul>
+
+      <aside class="mt-6 rounded-xl border border-amber-200 bg-amber-50 p-4">
+        <p class="text-xs font-bold text-amber-800">Check before saving</p>
+        <p class="mt-1 text-xs leading-5 text-amber-900/80">Make sure the amount is valid, the date is correct and the transaction type and category match the record. The application should reject missing or invalid required fields.</p>
+      </aside>
+      <footer class="absolute bottom-8 left-8 right-8 flex justify-between border-t border-slate-200 pt-3 text-[10px] text-slate-400 sm:left-14 sm:right-14"><span>Personal Budget and Expense Tracker</span><span>03 / 04</span></footer>
+    </section>
+
+    <!-- PAGE 4: BUDGETS, REPORTS AND HELP -->
+    <section class="guide-page relative min-h-[297mm] rounded-xl bg-white px-8 py-10 shadow-xl sm:px-14 sm:py-12">
+      <header class="flex items-center justify-between border-b border-slate-200 pb-5">
+        <div><p class="text-[10px] font-bold uppercase tracking-[0.2em] text-accent">03 · Budgets and reports</p><h2 class="mt-2 text-3xl font-extrabold tracking-tight text-ink">Turn records into insight</h2></div>
+        <div class="grid h-12 w-12 place-items-center rounded-2xl bg-mist text-2xl text-accent">▥</div>
+      </header>
+      <p class="mt-6 text-sm leading-7 text-slate-600">Budgets and reports help you compare your plan with actual spending. Review them regularly rather than relying on a single snapshot.</p>
+
+      <h3 class="mb-3 mt-6 text-base font-bold text-ink">Setting and monitoring a budget</h3>
+      <ol class="space-y-2.5">
+        <li class="flex gap-3"><span class="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-ink text-[10px] font-bold text-white">1</span><div><b class="text-xs text-ink">Open Budget Management</b><p class="text-[11px] leading-5 text-slate-500">Choose the budget feature in the application.</p></div></li>
+        <li class="flex gap-3"><span class="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-ink text-[10px] font-bold text-white">2</span><div><b class="text-xs text-ink">Select a period and category</b><p class="text-[11px] leading-5 text-slate-500">Choose the supported period, such as a month, and select a category if category budgets are available.</p></div></li>
+        <li class="flex gap-3"><span class="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-ink text-[10px] font-bold text-white">3</span><div><b class="text-xs text-ink">Enter the spending limit</b><p class="text-[11px] leading-5 text-slate-500">Type the amount you plan to spend and save the budget.</p></div></li>
+        <li class="flex gap-3"><span class="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-ink text-[10px] font-bold text-white">4</span><div><b class="text-xs text-ink">Review progress</b><p class="text-[11px] leading-5 text-slate-500">Compare the amount spent with the limit and check the remaining or overspent amount.</p></div></li>
+      </ol>
+
+      <div class="my-5 grid grid-cols-1 gap-3 sm:grid-cols-2">
+        <div class="rounded-xl bg-ink p-4 text-white"><p class="text-[9px] font-bold tracking-widest text-blue-200">REMAINING BUDGET</p><p class="mt-2 text-sm font-bold">Budget limit − eligible expenses</p></div>
+        <div class="rounded-xl bg-ink p-4 text-white"><p class="text-[9px] font-bold tracking-widest text-blue-200">NET BALANCE</p><p class="mt-2 text-sm font-bold">Total income − total expenses</p></div>
+      </div>
+
+      <h3 class="mb-3 text-base font-bold text-ink">Understanding dashboard information</h3>
+      <div class="grid grid-cols-2 gap-2.5">
+        <div class="rounded-xl border border-slate-200 p-3"><p class="text-[9px] font-bold tracking-widest text-slate-400">TOTAL INCOME</p><b class="mt-1 block text-xs text-ink">Money received</b><p class="mt-1 text-[10px] leading-4 text-slate-500">Sum of income records in the selected period.</p></div>
+        <div class="rounded-xl border border-slate-200 p-3"><p class="text-[9px] font-bold tracking-widest text-slate-400">TOTAL EXPENSES</p><b class="mt-1 block text-xs text-ink">Money spent</b><p class="mt-1 text-[10px] leading-4 text-slate-500">Sum of expense records in the selected period.</p></div>
+        <div class="rounded-xl border border-slate-200 p-3"><p class="text-[9px] font-bold tracking-widest text-slate-400">NET BALANCE</p><b class="mt-1 block text-xs text-ink">Income less expenses</b><p class="mt-1 text-[10px] leading-4 text-slate-500">Difference between the two totals.</p></div>
+        <div class="rounded-xl border border-slate-200 p-3"><p class="text-[9px] font-bold tracking-widest text-slate-400">BUDGET STATUS</p><b class="mt-1 block text-xs text-ink">Spent vs. limit</b><p class="mt-1 text-[10px] leading-4 text-slate-500">Shows remaining budget or an overspend.</p></div>
+      </div>
+
+      <h3 class="mb-2 mt-5 text-base font-bold text-ink">Reports, charts and troubleshooting</h3>
+      <p class="text-[11px] leading-5 text-slate-600">Use category summaries to identify where money is being spent. Date-based reports can help compare activity over time. Check the chart title, date range and currency before drawing conclusions. A period with no recorded transactions does not necessarily mean no spending occurred.</p>
+      <div class="mt-3 space-y-1.5 rounded-xl bg-slate-50 p-3 text-[10px] leading-4 text-slate-600">
+        <p><b class="text-ink">Missing transaction:</b> Check its date, selected period and filters.</p>
+        <p><b class="text-ink">Incorrect total:</b> Review duplicate, missing or miscategorised records.</p>
+        <p><b class="text-ink">Unexpected budget:</b> Check that the budget period and category match the expenses.</p>
+        <p><b class="text-ink">Form will not save:</b> Check required fields, amount format and date.</p>
+      </div>
+      <aside class="mt-4 rounded-xl border border-emerald-100 bg-emerald-50 p-3">
+        <p class="text-xs font-bold text-emerald-800">Privacy reminder</p>
+        <p class="mt-1 text-[10px] leading-4 text-emerald-900/80">Financial records are sensitive. Protect your sign-in details if accounts are enabled and avoid sharing screenshots containing private information.</p>
+      </aside>
+      <footer class="absolute bottom-8 left-8 right-8 flex justify-between border-t border-slate-200 pt-3 text-[10px] text-slate-400 sm:left-14 sm:right-14"><span>Personal Budget and Expense Tracker</span><span>04 / 04</span></footer>
+    </section>
+  </main>
+</body>
+</html>
